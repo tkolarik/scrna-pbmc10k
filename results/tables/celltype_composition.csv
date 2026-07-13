@@ -1,0 +1,14 @@
+cell_type,n_cells,pct
+CD14 Monocyte,3100,29.5
+CD4 T cell (memory),1832,17.4
+CD4 T cell (naive),1178,11.2
+B cell (naive),978,9.3
+CD8 T cell,780,7.4
+CD8 T cell (effector/memory),775,7.4
+NK cell,591,5.6
+B cell,485,4.6
+CD16 Monocyte,346,3.3
+cDC,173,1.6
+Platelet,165,1.6
+pDC,71,0.7
+HSPC,28,0.3

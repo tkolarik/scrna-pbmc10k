@@ -1,0 +1,4 @@
+n_pcs,n_clusters,ari_vs_30pc,reference_cluster_recovery,pDC_recall,pDC_precision,HSPC_recall,HSPC_precision
+12,13,0.7022314037328522,0.8616454008760236,1.0,1.0,1.0,1.0
+20,15,0.7741806076573262,0.8950676061702533,1.0,1.0,1.0,1.0
+30,14,1.0,1.0,1.0,1.0,1.0,1.0
